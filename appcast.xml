@@ -5,6 +5,56 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b13</title>
+            <pubDate>Sun, 29 Nov 2026 22:33:03 +0000</pubDate>
+            <sparkle:version>1.31.0b13</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b13</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b13 (2026-11-29)</h3>
+<p><strong>A soft sound tells you when slow text lands.</strong> When your dictated text takes a moment to appear after you stop, Vox now plays the stop sound again, quieter, at the moment the text is pasted. Fast text plays no extra sound. Turn off Start and stop sounds to hear neither.</p>
+<h3>Vox 1.31.0b12 (2026-11-29)</h3>
+<p><strong>Your dictation keeps going.</strong> If you press the Read Aloud shortcut while you dictate and nothing is selected, the dictation now goes on. Before, the press always stopped it. With text selected, Vox ends the dictation and reads the text, as before.</p>
+<p><strong>Read Aloud and a paste no longer get in each other's way.</strong> If you press Read Aloud just as a dictation pastes, Vox no longer reads your dictated words by mistake or puts your old clipboard back over the paste.</p>
+<h3>Vox 1.31.0b11 (2026-11-29)</h3>
+<p><strong>Press again to stop, press once more to pick up where you were.</strong> When Vox is reading your text aloud, the Read Aloud shortcut on the same text now stops it. The next press continues from the sentence where it stopped, and a press on a paused read continues it. Before, every press started the text again from the beginning. Select other text and the press reads that instead.</p>
+<p><strong>Go back while a long text is still being read.</strong> You can drag the player's scrubber back to hear a part again while Vox is still making the rest. The time in the player counts up until the whole text is ready.</p>
+<h3>Vox 1.31.0b10 (2026-11-29)</h3>
+<p><strong>Japanese and Chinese quotes stay together.</strong> Read Aloud keeps a closing 」 or 』 with the sentence it ends, so the voice no longer pauses before it. A period right before a dash or an accented letter, as in "done.—And", no longer splits the sentence in two.</p>
+<h3>Vox 1.31.0b9 (2026-11-25)</h3>
+<p><strong>Numbers and short forms read correctly.</strong> Read Aloud no longer breaks text at a period in the middle of a sentence, so "3.14", "2:30 p.m." and "Wait..." go to the voice as you wrote them. Text you read before this update is made again the next time you read it.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b13/Vox-1.31.0b13.zip"
+                sparkle:edSignature="qsessuRfLuZKLfD4cfiXm577/oGhXtnA8TwHjY6Lpv8GH35CAdmY4gUOdDERS4AXTnGeYobU5+bqG7cNn7MHAA=="
+                length="13479563"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b13/Vox-1.31.0b12-to-1.31.0b13.delta"
+                    sparkle:version="1.31.0b13"
+                    sparkle:deltaFrom="1.31.0b12"
+                    sparkle:edSignature="toQC2T2Vq5wTQzLCc8M62zdHXhtNElWvwPqrz61qW23io6O38I0z6AAFmUhvdCam+7C8ZnOIil9Es7fYMdg1Aw=="
+                    length="998722"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b13/Vox-1.31.0b11-to-1.31.0b13.delta"
+                    sparkle:version="1.31.0b13"
+                    sparkle:deltaFrom="1.31.0b11"
+                    sparkle:edSignature="PHM2M7pwHk+UAQKjkjsuaEbLzB9Fn4brhj+NsuUZXo+ECeIgCK2fqNBOAHPYOCbI5GbkFfRPDbtLqtpiikRWDQ=="
+                    length="1131570"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b13/Vox-1.30.0-to-1.31.0b13.delta"
+                    sparkle:version="1.31.0b13"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="hmLqgfWU8Pod74bUENprkjgyercdfrTiJfC7i6cU1kCPnLtMNXoNmTnpW286GlQF9OxPcuUz+RBFfL63RtY6DA=="
+                    length="1690834"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b12</title>
             <pubDate>Sun, 29 Nov 2026 21:42:15 +0000</pubDate>
             <sparkle:version>1.31.0b12</sparkle:version>
