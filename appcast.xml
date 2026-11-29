@@ -5,6 +5,58 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b11</title>
+            <pubDate>Sun, 29 Nov 2026 21:09:18 +0000</pubDate>
+            <sparkle:version>1.31.0b11</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b11</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b11 (2026-11-29)</h3>
+<p><strong>Press again to stop, press once more to pick up where you were.</strong> When Vox is reading your text aloud, the Read Aloud shortcut on the same text now stops it. The next press continues from the sentence where it stopped, and a press on a paused read continues it. Before, every press started the text again from the beginning. Select other text and the press reads that instead.</p>
+<p><strong>Go back while a long text is still being read.</strong> You can drag the player's scrubber back to hear a part again while Vox is still making the rest. The time in the player counts up until the whole text is ready.</p>
+<h3>Vox 1.31.0b10 (2026-11-29)</h3>
+<p><strong>Japanese and Chinese quotes stay together.</strong> Read Aloud keeps a closing 」 or 』 with the sentence it ends, so the voice no longer pauses before it. A period right before a dash or an accented letter, as in "done.—And", no longer splits the sentence in two.</p>
+<h3>Vox 1.31.0b9 (2026-11-25)</h3>
+<p><strong>Numbers and short forms read correctly.</strong> Read Aloud no longer breaks text at a period in the middle of a sentence, so "3.14", "2:30 p.m." and "Wait..." go to the voice as you wrote them. Text you read before this update is made again the next time you read it.</p>
+<h3>Vox 1.31.0b8 (2026-11-25)</h3>
+<p><strong>Less waiting on "Preparing the model…" after you open Vox.</strong> When Vox keeps the dictation model loaded, it now checks the model about once an hour while you're not using it, and prepares it again if macOS has deleted it. Before, your next launch did that work while you waited. You can still see the wait after a macOS update, or if macOS deletes the model shortly before you quit Vox.</p>
+<h3>Vox 1.31.0b7 (2026-11-24)</h3>
+<p><strong>More keys can be a shortcut on their own.</strong> Any Vox shortcut can now be one Control, Shift, Command or fn key, just like Option. Click the shortcut field in Settings › Dictation › Shortcuts or Settings › Read Aloud › Shortcuts, then press and release the key. Vox shows which side you pressed, and the menu beside it changes it to Left, Right or Either.</p>
+<p><strong>Your other shortcuts still work.</strong> ⌘C, ⌘Tab, capital letters and other key combinations go to the app in front as before, and Vox doesn't act on them.</p>
+<p><strong>A note when a key has another job.</strong> Vox tells you when Shift could go off while you type, and when macOS may also use fn, with a link to the Keyboard settings where you can change that.</p>
+<p><strong>Shortcuts on ⌘V, ⌘C or Return are more reliable.</strong> Push to talk keeps working on these keys after Vox pastes, copies or presses Return for you. If Vox can't get a shortcut back, Settings shows it.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b11/Vox-1.31.0b11.zip"
+                sparkle:edSignature="PMDTbD4JsX0DEcxjKhEA25hO/fNjz8KtA1aSQwuuv8Ns35pTAS5HtrWq8B0djIvDPaPoi15PJwSFn9ntjirVCg=="
+                length="13460747"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b11/Vox-1.31.0b10-to-1.31.0b11.delta"
+                    sparkle:version="1.31.0b11"
+                    sparkle:deltaFrom="1.31.0b10"
+                    sparkle:edSignature="bmaSzJGAHKBUY4B6uYhvyK+5vvO/bl6ZzyDoaZiGSPCCDqYBYw8Ls6MuyTuZw9D/CXDQ33YLsBk3W9KoKTVvBw=="
+                    length="1062334"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b11/Vox-1.31.0b9-to-1.31.0b11.delta"
+                    sparkle:version="1.31.0b11"
+                    sparkle:deltaFrom="1.31.0b9"
+                    sparkle:edSignature="Xf81QBMdj3Ar3wxc41MFXY7cfCvYWp+OLwk3RDG/rZH3qG5bS9iAdIadWWNFYcIc0lYgMbby7Q3FkKShHliIBw=="
+                    length="1114046"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b11/Vox-1.30.0-to-1.31.0b11.delta"
+                    sparkle:version="1.31.0b11"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="dKQzd2sNKsauu7X+/pCrKtkJ3NocdEikcTaytg+Jtcr+ysFviNfESfSuoTxzP+yiCMNpiJiP37XWBG5XFBe+AQ=="
+                    length="1649102"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b10</title>
             <pubDate>Sun, 29 Nov 2026 20:23:16 +0000</pubDate>
             <sparkle:version>1.31.0b10</sparkle:version>
