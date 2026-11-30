@@ -5,6 +5,60 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b18</title>
+            <pubDate>Mon, 30 Nov 2026 14:10:54 +0000</pubDate>
+            <sparkle:version>1.31.0b18</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b18</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b18 (2026-11-30)</h3>
+<p><strong>The read-aloud card buttons work again.</strong> In the card that opens from the pill, the speed, back 15 seconds, play and pause, and forward 30 seconds buttons now act when you click them, also when the text you read is long.</p>
+<h3>Vox 1.31.0b17 (2026-11-30)</h3>
+<p><strong>A new pill for dictation and read aloud.</strong> Vox now has one pill for both. It grows from your press, listens with a waveform and shows your words as you speak. When Vox reads aloud, the same pill shows a map of the clip with pause and play. Rest the pointer on it to open a card with the speed and the voice.</p>
+<p><strong>Problems show in the pill.</strong> When something does not work, the pill says so in place, with Retry or Open Settings where they help. Press Esc or click ✕ to dismiss it.</p>
+<p><strong>Read aloud while you dictate.</strong> Press the read-aloud shortcut during a dictation: Vox saves your recording in History and starts the read. Press it while Vox finishes a dictation: the read starts after your text is in.</p>
+<p><strong>Pill settings in one place.</strong> Settings › General › Appearance now holds the pill's Size, Position, Show live transcript and Show time. Show time is on by default. A choice you made before stays.</p>
+<p><strong>Gone:</strong> the recording dot setting, the old floating player and the old listening pill.</p>
+<h3>Vox 1.31.0b16 (2026-11-29)</h3>
+<p><strong>A tidier menu bar menu.</strong> Add to Dictionary now comes first. While Vox reads aloud, the playback controls sit under a simple "Reading Aloud" header. Your recent items now appear under History, and Settings and Check for Updates sit together above Quit.</p>
+<p><strong>Click a dictation to put it where you type.</strong> Clicking a dictation in the menu's History now inserts its text at your cursor. Its submenu also has Copy and Play. Spoken items still play when you click them.</p>
+<p><strong>Fewer menu items.</strong> Copy Last Transcript and the version line are gone from the menu. Use a History item instead, or set a Play Again shortcut in Settings › Read Aloud › Shortcuts. Settings › General shows the version.</p>
+<h3>Vox 1.31.0b15 (2026-11-29)</h3>
+<p><strong>Change the voice without starting over.</strong> A read aloud that you stopped now continues where it stopped, even after you change the voice or the speed. Vox reads the rest of the text in the new voice, and History keeps that part as its own item.</p>
+<h3>Vox 1.31.0b14 (2026-11-29)</h3>
+<p><strong>Start the next dictation right away.</strong> You no longer wait for Vox to finish the last dictation. Press the dictation shortcut again and the new recording starts at once, while the earlier text still pastes first. Esc then stops only the new recording. Push to talk waits until the earlier text appears.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b18/Vox-1.31.0b18.zip"
+                sparkle:edSignature="iiyWY0Q41Rj4sgJS7c+T2yELquQy7qsNFmU3b6yeq/xpCZk/CAdaGr26eH5LJcn5hwU3qaozfQ/IfNwpxZtHAQ=="
+                length="13523725"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b18/Vox-1.31.0b17-to-1.31.0b18.delta"
+                    sparkle:version="1.31.0b18"
+                    sparkle:deltaFrom="1.31.0b17"
+                    sparkle:edSignature="OjoAcOcUG8DfL/nJVDfW4oafExvglpRtgtx0I3BUz8CUIshr9PgZ0Wsjwwr08hkTqp9R7XNw1GzbNgi4fZU3BQ=="
+                    length="917934"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b18/Vox-1.31.0b16-to-1.31.0b18.delta"
+                    sparkle:version="1.31.0b18"
+                    sparkle:deltaFrom="1.31.0b16"
+                    sparkle:edSignature="CqGu21rndPPlz7U7FARY6ASPpxUF9qmWZ3ymU4vSPnHovDbHJY920I2zHLQeh9yYvLG3V2T+5bUAATxzQQK8CQ=="
+                    length="1420498"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b18/Vox-1.30.0-to-1.31.0b18.delta"
+                    sparkle:version="1.31.0b18"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="YeHkjbX3POqrM5cR/cjYr/E4D9/v9AsR3VNbRRt+UpRdt6EwqAT1u/wSrmcshl+zb8xkqmOzz2q7/0JSRl+DBw=="
+                    length="1928434"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b17</title>
             <pubDate>Mon, 30 Nov 2026 13:01:06 +0000</pubDate>
             <sparkle:version>1.31.0b17</sparkle:version>
