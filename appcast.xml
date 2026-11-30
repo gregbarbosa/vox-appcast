@@ -5,6 +5,56 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b23</title>
+            <pubDate>Mon, 30 Nov 2026 21:17:27 +0000</pubDate>
+            <sparkle:version>1.31.0b23</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b23</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b23 (2026-11-30)</h3>
+<p><strong>A message no longer covers your read.</strong> If you press read aloud with nothing selected and then try again, the "Select some text first" message now clears away when the read starts. The read keeps its time, and resting the pointer on the pill opens its card again.</p>
+<h3>Vox 1.31.0b22 (2026-11-30)</h3>
+<p><strong>The card keeps up with the voice.</strong> When you read the same text again, or pick up where you stopped, the text in the card now moves with the audio. Before, it could stay on the first lines while Vox read further on.</p>
+<h3>Vox 1.31.0b21 (2026-11-30)</h3>
+<p><strong>Find a take by its time.</strong> Each row in History now shows the clock time beside its age, such as "8:10 AM · 3 hr. ago". An older row also shows its date, so you can find a specific take.</p>
+<h3>Vox 1.31.0b20 (2026-11-30)</h3>
+<p><strong>Fewer "No speech heard" messages.</strong> When you start to speak at the same moment you press the shortcut, Vox could miss all your words and say "No speech heard". Vox now tries such a take once more, so your words come through.</p>
+<h3>Vox 1.31.0b19 (2026-11-30)</h3>
+<p><strong>Easier to see with Increase Contrast.</strong> When you turn on Increase Contrast in System Settings › Accessibility › Display, the dim time and the dim waveform in the pill are now brighter, so you can read them.</p>
+<p><strong>No extra sound before a read.</strong> When a read waits for your dictation, Vox no longer plays the quiet "your text is in" sound after a slow paste. The read that starts tells you the text is in.</p>
+<p><strong>A quick tap no longer pastes by accident.</strong> If you start a toggle dictation and stop it at once, Vox now cancels it and pastes nothing. The recording stays in History, as it does when you press Esc.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b23/Vox-1.31.0b23.zip"
+                sparkle:edSignature="wsTgCzvJvR+eRT0suMmKy+KwNifHNwEtkmJAy72QgMvBIrPdbm4wC4k/4H22kkXjExzWdCNcUfCuY9QjGonvDw=="
+                length="13535183"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b23/Vox-1.31.0b22-to-1.31.0b23.delta"
+                    sparkle:version="1.31.0b23"
+                    sparkle:deltaFrom="1.31.0b22"
+                    sparkle:edSignature="kndShfGBSSyDlqN/l7b0hJcV1LQSuDE6edMAZh0vkOsAv8EeAuDYGMt0CCUe5mhriRJp4BeHuJrPqA+Em5XmCg=="
+                    length="816830"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b23/Vox-1.31.0b21-to-1.31.0b23.delta"
+                    sparkle:version="1.31.0b23"
+                    sparkle:deltaFrom="1.31.0b21"
+                    sparkle:edSignature="jNIeRGqCvb1hfNCAfO5UWzMMHy9KqoHxV5Oel47JObMzZ9o3YDhhUjlet1oyHvA+ALlxdC/FQ90frefPtsUpDQ=="
+                    length="964254"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b23/Vox-1.30.0-to-1.31.0b23.delta"
+                    sparkle:version="1.31.0b23"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="fehFu7YTlv2Q4k7l8Ktai1SK2FSsuf+Z+Eobtpc+fI6Gf7DUZvzNjtEmzMTx2nneSLUA7yuyMemXQeV9VmoBBA=="
+                    length="1937214"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b22</title>
             <pubDate>Mon, 30 Nov 2026 20:11:46 +0000</pubDate>
             <sparkle:version>1.31.0b22</sparkle:version>
