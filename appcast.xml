@@ -5,6 +5,54 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b26</title>
+            <pubDate>Wed, 09 Dec 2026 16:36:04 +0000</pubDate>
+            <sparkle:version>1.31.0b26</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b26</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b26 (2026-12-09)</h3>
+<p><strong>The pill is easier to see with Increase Contrast.</strong> When Accessibility › Display › Increase Contrast is on, the waveform that shows Vox is working after you stop dictating is now as clear as the rest of the pill. This is also true when Reduce Motion is on.</p>
+<h3>Vox 1.31.0b25 (2026-11-30)</h3>
+<p><strong>The pill shows the time left again.</strong> With Show time on, a read showed "−0:00" from start to end. Now the time counts down from the first audio.</p>
+<h3>Vox 1.31.0b24 (2026-11-30)</h3>
+<p><strong>No change you can see.</strong> This beta adds tests for the pill and keeps the app the same as 1.31.0b23.</p>
+<h3>Vox 1.31.0b23 (2026-11-30)</h3>
+<p><strong>A message no longer covers your read.</strong> If you press read aloud with nothing selected and then try again, the "Select some text first" message now clears away when the read starts. The read keeps its time, and resting the pointer on the pill opens its card again.</p>
+<h3>Vox 1.31.0b22 (2026-11-30)</h3>
+<p><strong>The card keeps up with the voice.</strong> When you read the same text again, or pick up where you stopped, the text in the card now moves with the audio. Before, it could stay on the first lines while Vox read further on.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b26/Vox-1.31.0b26.zip"
+                sparkle:edSignature="E8XedUfO/XnCcIi2+OVJoSuTqWevYJE0cg+zgX+sid0NHDT+mvPfZfwbrl0HurZQ5T8olw67QlO91mSyATT3DQ=="
+                length="13536365"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b26/Vox-1.31.0b25-to-1.31.0b26.delta"
+                    sparkle:version="1.31.0b26"
+                    sparkle:deltaFrom="1.31.0b25"
+                    sparkle:edSignature="2ju4yL0gIohlaoEpxaM8NSnN9kJjA2K47WBO94a1eGenBlUDUQdBxsqGH0Z7wk4U8LFD83pqQk9ZDF0eAU7zDA=="
+                    length="599822"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b26/Vox-1.31.0b24-to-1.31.0b26.delta"
+                    sparkle:version="1.31.0b26"
+                    sparkle:deltaFrom="1.31.0b24"
+                    sparkle:edSignature="3L3olZKWgS0nU8KExhXo3XOFOSi5wDRYCuCO6KWzbNpUH2T6OgDbkCiEByO1Amt86x+da3BiaRrFr5AfAUCWCg=="
+                    length="657422"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b26/Vox-1.30.0-to-1.31.0b26.delta"
+                    sparkle:version="1.31.0b26"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="iG9X+b43DVvm+NVpiEaUBppAzFg18tS+b7HD8pkFtEBLSEwrxspyH794eA5F1atSruQln3IbKNGvrb+qvs1cDA=="
+                    length="1941182"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b25</title>
             <pubDate>Tue, 01 Dec 2026 03:28:46 +0000</pubDate>
             <sparkle:version>1.31.0b25</sparkle:version>
