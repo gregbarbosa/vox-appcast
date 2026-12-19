@@ -5,6 +5,56 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b28</title>
+            <pubDate>Sat, 19 Dec 2026 08:08:08 +0000</pubDate>
+            <sparkle:version>1.31.0b28</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b28</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b28 (2026-12-19)</h3>
+<p><strong>The microphone goes off when you let go.</strong> A very quick press and release of push to talk could leave Vox recording. Now it always stops.</p>
+<p><strong>Shortcuts no longer leave the microphone on.</strong> If Listen and Transcribe cannot start, it now stops the recording as well as telling you.</p>
+<p><strong>Transcribe Again stays out of your dictation.</strong> With Parakeet Unified, you can start a dictation while History works on an older recording, and the two no longer mix.</p>
+<h3>Vox 1.31.0b27 (2026-12-17)</h3>
+<p><strong>Vox keeps a record when it stops on its own.</strong> If Vox quits without you choosing Quit, it now notes how long it ran and how much memory it used. An unexpected error also saves its details. Choose Export Diagnostics and send the file, and we can find what stopped it.</p>
+<h3>Vox 1.31.0b26 (2026-12-09)</h3>
+<p><strong>The pill is easier to see with Increase Contrast.</strong> When Accessibility › Display › Increase Contrast is on, the waveform that shows Vox is working after you stop dictating is now as clear as the rest of the pill. This is also true when Reduce Motion is on.</p>
+<h3>Vox 1.31.0b25 (2026-11-30)</h3>
+<p><strong>The pill shows the time left again.</strong> With Show time on, a read showed "−0:00" from start to end. Now the time counts down from the first audio.</p>
+<h3>Vox 1.31.0b24 (2026-11-30)</h3>
+<p><strong>No change you can see.</strong> This beta adds tests for the pill and keeps the app the same as 1.31.0b23.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b28/Vox-1.31.0b28.zip"
+                sparkle:edSignature="11Wj/7Jnnx/Zmg6vQmoOy71dLmrfjre6Ttheew89zP/kSuGO0lTFdoqOJPEmvTpiwsZod91RwMR3BrShl6GbCg=="
+                length="13556624"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b28/Vox-1.31.0b27-to-1.31.0b28.delta"
+                    sparkle:version="1.31.0b28"
+                    sparkle:deltaFrom="1.31.0b27"
+                    sparkle:edSignature="pHdyS/tm1gONltwmo9TJXY8TkbDjoAe1LIcDWUkwiTBcSN2hLde2SLm1qVM76Fxs7IkSS4D+OQuErRkDUTe3Ag=="
+                    length="1357930"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b28/Vox-1.31.0b26-to-1.31.0b28.delta"
+                    sparkle:version="1.31.0b28"
+                    sparkle:deltaFrom="1.31.0b26"
+                    sparkle:edSignature="wNDgqlEWXuHjl64tCd5lL3VyJ20OmwxiTQlPX/iwjarrz95Wugh9eno4rTNnMBtfCSLct+nPWRgNnxZq1mTWBw=="
+                    length="1441054"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b28/Vox-1.30.0-to-1.31.0b28.delta"
+                    sparkle:version="1.31.0b28"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="yv6jKK2A1rvQBwE+3RjI/CStWi4Wzd4JC5TOfYayUYSaoV//572f8HD30suqUZb6moU8Ky9ZlUILGXbhcBClAA=="
+                    length="2092986"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b27</title>
             <pubDate>Fri, 18 Dec 2026 14:20:42 +0000</pubDate>
             <sparkle:version>1.31.0b27</sparkle:version>
