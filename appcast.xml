@@ -5,6 +5,61 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b30</title>
+            <pubDate>Sat, 19 Dec 2026 08:58:13 +0000</pubDate>
+            <sparkle:version>1.31.0b30</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b30</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b30 (2026-12-19)</h3>
+<p><strong>Vox follows your microphone again.</strong> If you switched from a chosen microphone to System Default, or unplugged the one you chose, Vox could stay on the old one until you restarted it. Now the next dictation uses the right microphone.</p>
+<p><strong>The end of your last word is safe.</strong> When your Mac was busy at the moment you stopped, a dictation could lose its last bit of sound. Now Vox keeps all of it.</p>
+<p><strong>Fewer surprise quits.</strong> We fixed a rare crash that could happen as a dictation started or ended.</p>
+<h3>Vox 1.31.0b29 (2026-12-19)</h3>
+<p><strong>A read that cannot play tells you.</strong> If the sound output does not start, the pill now says "Can't read aloud" and gives you Retry. Before, it looked as if it was playing, with no sound.</p>
+<p><strong>Stop means stop.</strong> If you stop or pause a long read just as its first words are ready, it no longer starts to play anyway.</p>
+<p><strong>Open Settings in the pill works right away.</strong> When a message in the pill offers Open Settings, the button now works from the moment Vox starts.</p>
+<p><strong>You hear about a problem when your screen is asleep.</strong> If something goes wrong while the display sleeps, Vox now sends a notification, also when it has just started.</p>
+<h3>Vox 1.31.0b28 (2026-12-19)</h3>
+<p><strong>The microphone goes off when you let go.</strong> A very quick press and release of push to talk could leave Vox recording. Now it always stops.</p>
+<p><strong>Shortcuts no longer leave the microphone on.</strong> If Listen and Transcribe cannot start, it now stops the recording as well as telling you.</p>
+<p><strong>Transcribe Again stays out of your dictation.</strong> With Parakeet Unified, you can start a dictation while History works on an older recording, and the two no longer mix.</p>
+<h3>Vox 1.31.0b27 (2026-12-17)</h3>
+<p><strong>Vox keeps a record when it stops on its own.</strong> If Vox quits without you choosing Quit, it now notes how long it ran and how much memory it used. An unexpected error also saves its details. Choose Export Diagnostics and send the file, and we can find what stopped it.</p>
+<h3>Vox 1.31.0b26 (2026-12-09)</h3>
+<p><strong>The pill is easier to see with Increase Contrast.</strong> When Accessibility › Display › Increase Contrast is on, the waveform that shows Vox is working after you stop dictating is now as clear as the rest of the pill. This is also true when Reduce Motion is on.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b30/Vox-1.31.0b30.zip"
+                sparkle:edSignature="BHZZUoZnZT/URmXBa1FYmo1XVZMab+NR/rGQFJgBmOry3s7PLCdySLBLmu3m34cMmTWn8r2Yt2ebh8B+2ZDhCw=="
+                length="13563962"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b30/Vox-1.31.0b29-to-1.31.0b30.delta"
+                    sparkle:version="1.31.0b30"
+                    sparkle:deltaFrom="1.31.0b29"
+                    sparkle:edSignature="UG+1oeKGNcWco48ssx1QRIRc/TTTOIfHRZTdTozE+5dq5ryd9AN78WrgXfI1JDm2T2lzL3WT9wscS1uBLaBZCA=="
+                    length="1028014"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b30/Vox-1.31.0b28-to-1.31.0b30.delta"
+                    sparkle:version="1.31.0b30"
+                    sparkle:deltaFrom="1.31.0b28"
+                    sparkle:edSignature="C+JKD4E3mk3RzkSgnVaYJdrHkYJ2Y6j1BDiOgXqpSAaH4bwWK9AA1d1uANClBlAvLtpwmn/FGtTy/WTeH0/lDA=="
+                    length="1216250"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b30/Vox-1.30.0-to-1.31.0b30.delta"
+                    sparkle:version="1.31.0b30"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="R+57YWsMy9kmTAbTH+SMrqnk7TB7V10xAQf19p+53VrWotO2yUUc427hiYYAfdzy7aNFT6qjvHJe3JVnGToiDg=="
+                    length="2119162"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b29</title>
             <pubDate>Sat, 19 Dec 2026 08:31:58 +0000</pubDate>
             <sparkle:version>1.31.0b29</sparkle:version>
