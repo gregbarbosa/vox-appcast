@@ -5,6 +5,54 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b40</title>
+            <pubDate>Sun, 20 Dec 2026 23:56:33 +0000</pubDate>
+            <sparkle:version>1.31.0b40</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b40</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b40 (2026-12-20)</h3>
+<ul><li>Dictation: muting and un-muting other audio no longer runs on the main thread, so the app stays smooth when you stop. The stop sound waits for the un-mute, so you hear it.</li><li>Dictation: the Fast clean-up step no longer pauses the app for up to 50 ms on long dictations.</li><li>Dictation: a lone-modifier hold does one model check instead of two.</li></ul>
+<h3>Vox 1.31.0b39 (2026-12-20)</h3>
+<ul><li>Settings: the General page no longer checks the microphone and login status on each letter that you type in the sidebar search.</li><li>Settings: moving a speed slider redraws only that slider, not the whole Read Aloud page.</li><li>Settings: the Dictation page opens at once. Vox now finds your microphones in the background.</li><li>Downloads: a delete that fails during a download no longer leaves the model stuck on "Downloading".</li></ul>
+<h3>Vox 1.31.0b38 (2026-12-20)</h3>
+<ul><li>When macOS clears its copy of the prepared dictation model, Vox is ready to dictate in about 4 seconds instead of about 30. It uses a quick copy of the model until the full copy is ready.</li><li>After a restart, dictation gets its model first again, so it is ready sooner.</li></ul>
+<h3>Vox 1.31.0b37 (2026-12-20)</h3>
+<ul><li>Your shortcuts respond sooner after Vox starts.</li><li>After a restart, the read-aloud voice now gets ready at the same time as dictation, instead of after it.</li><li>The History page stays quick as you type in Search, even with hundreds of dictations.</li></ul>
+<h3>Vox 1.31.0b36 (2026-12-20)</h3>
+<ul><li>When "Keep text on the clipboard" is off, clipboard managers such as Paste, Maccy and Raycast no longer save each dictation.</li></ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b40/Vox-1.31.0b40.zip"
+                sparkle:edSignature="BmWKaL1uzjSmugZI2k3R71/nfXGzN2RGZnydPP8ePAboIfUwjeN4/O5YZy89n5CZAq39S0nGKrBnlUeJUEHsAw=="
+                length="13600129"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b40/Vox-1.31.0b39-to-1.31.0b40.delta"
+                    sparkle:version="1.31.0b40"
+                    sparkle:deltaFrom="1.31.0b39"
+                    sparkle:edSignature="31/3nqQiwFLJJIbeF8AEeO+1RRmhP+NkmG81BehGvH3MuHCV1ZJmFgBQGIat0jl7oCH4odkxdWAvscLgnQ9ODA=="
+                    length="1081966"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b40/Vox-1.31.0b38-to-1.31.0b40.delta"
+                    sparkle:version="1.31.0b40"
+                    sparkle:deltaFrom="1.31.0b38"
+                    sparkle:edSignature="uJVNhTu6sgTs+77dHszcu3KMzBl5k0z9RKSmbivuPkf8cM21N95iuqqWwdWQK1UtGrF3ah3I5cNRr7tpwwHPAA=="
+                    length="1191562"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b40/Vox-1.30.0-to-1.31.0b40.delta"
+                    sparkle:version="1.31.0b40"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="HZJ2K18jcgZWT1S+9m+AegI4pCcHaxFVQA0Fmo8VhZsf+nCNY9xu+aL32EbQTIulR8BB0zB3Yf8rttIScIPWCQ=="
+                    length="2191574"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b39</title>
             <pubDate>Sun, 20 Dec 2026 23:33:02 +0000</pubDate>
             <sparkle:version>1.31.0b39</sparkle:version>
