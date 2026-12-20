@@ -5,6 +5,62 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b38</title>
+            <pubDate>Sun, 20 Dec 2026 23:02:21 +0000</pubDate>
+            <sparkle:version>1.31.0b38</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b38</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b38 (2026-12-20)</h3>
+<ul><li>When macOS clears its copy of the prepared dictation model, Vox is ready to dictate in about 4 seconds instead of about 30. It uses a quick copy of the model until the full copy is ready.</li><li>After a restart, dictation gets its model first again, so it is ready sooner.</li></ul>
+<h3>Vox 1.31.0b37 (2026-12-20)</h3>
+<ul><li>Your shortcuts respond sooner after Vox starts.</li><li>After a restart, the read-aloud voice now gets ready at the same time as dictation, instead of after it.</li><li>The History page stays quick as you type in Search, even with hundreds of dictations.</li></ul>
+<h3>Vox 1.31.0b36 (2026-12-20)</h3>
+<ul><li>When "Keep text on the clipboard" is off, clipboard managers such as Paste, Maccy and Raycast no longer save each dictation.</li></ul>
+<h3>Vox 1.31.0b35 (2026-12-20)</h3>
+<p><strong>Esc means stop.</strong> If you pressed Esc just before your words landed, Vox could still paste them and press Return. Now nothing is pasted, and your text waits for you in History. Press Esc a moment later, and Vox leaves out the Return. Esc also stops a Retry that is running in the pill.</p>
+<p><strong>Your History is safer.</strong> If Vox could not read your History file when it opened, it could start over with an empty list. Now it leaves the file alone and tries again until your History is back.</p>
+<p><strong>Settings show what Vox really uses.</strong> If the microphone you chose is unplugged, you now see "Not connected", and Vox uses your Mac's default until it returns. A start sound that is missing no longer leaves an empty menu.</p>
+<p><strong>Shortcuts turn the microphone off.</strong> When you stop a "Listen and Transcribe" shortcut, Vox stops listening at once.</p>
+<p><strong>Clearer answers in the pill.</strong> A Retry that hears nothing now says "No speech heard". And if you cancel a download and start it again, you see its progress.</p>
+<h3>Vox 1.31.0b34 (2026-12-20)</h3>
+<p><strong>Long dictations get punctuation to the end.</strong> With Fast clean up, a dictation longer than about 200 words lost its punctuation halfway. Now all of it is punctuated. Numbers and web addresses stay as they are too: "3.5 dollars" no longer turns into "3.5 Dollars".</p>
+<p><strong>Play again works after you stop.</strong> If you stopped a read and pressed play on the finished pill, nothing came out. Now it plays. You can also drag back on a finished read, and it carries on from there.</p>
+<p><strong>The pill tells you when something goes wrong.</strong> A read that failed before its first word could sit on "Playing" forever. Now you see what happened, with a Retry button. Retry on a failed dictation ends properly too, and messages no longer stay around when you start to dictate.</p>
+<p><strong>Your dictionary behaves better.</strong> Lists from Excel or Windows now import in full, and Undo no longer makes a second copy of a word. A word like ".NET" or "C++" no longer changes "a net" or "vitamin c". To get "C++" when you say "see plus plus", add that phrase under "When Vox hears".</p>
+<p><strong>VoiceOver knows which pill is which.</strong> It now says "Read Aloud" while Vox reads to you.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b38/Vox-1.31.0b38.zip"
+                sparkle:edSignature="iTJ3hH7HC5t/9GrQExnKDtpFTS2wKBQAy16NxHNmpxAWijaWnwDYAHJO+0L3BCjqhLwt6DuzQqdD1e6CHdPFCg=="
+                length="13599398"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b38/Vox-1.31.0b37-to-1.31.0b38.delta"
+                    sparkle:version="1.31.0b38"
+                    sparkle:deltaFrom="1.31.0b37"
+                    sparkle:edSignature="d+hHVUow8CYXnocIgQpHnu5i19V0VEQNDHVQk1abp+5w3fWZI6btZ5eh1hl9WaUkWMeSjyaD40kFOJwbY8lxBw=="
+                    length="1132798"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b38/Vox-1.31.0b36-to-1.31.0b38.delta"
+                    sparkle:version="1.31.0b38"
+                    sparkle:deltaFrom="1.31.0b36"
+                    sparkle:edSignature="YMGQDXBFqLsWzYrrR8Iew6Fk/Wrx9k1wEYS7pEHnTubjLSPQGEaDrd5/6Gl3RBrQW/MeHTu+n0EMMZN53H/6AA=="
+                    length="1161914"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b38/Vox-1.30.0-to-1.31.0b38.delta"
+                    sparkle:version="1.31.0b38"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="f2y7yKwkrAkuQ3vHiaYlwRd31+ycns8gMK6EPG2biiSxgz7yTJDAuzXVLpbEzTO0DTo4KtfZBjKDI4lnnSmjBQ=="
+                    length="2187518"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b37</title>
             <pubDate>Sun, 20 Dec 2026 22:10:22 +0000</pubDate>
             <sparkle:version>1.31.0b37</sparkle:version>
