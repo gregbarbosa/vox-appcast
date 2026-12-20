@@ -5,6 +5,66 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b35</title>
+            <pubDate>Sun, 20 Dec 2026 18:17:11 +0000</pubDate>
+            <sparkle:version>1.31.0b35</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b35</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b35 (2026-12-20)</h3>
+<p><strong>Esc means stop.</strong> If you pressed Esc just before your words landed, Vox could still paste them and press Return. Now nothing is pasted, and your text waits for you in History. Press Esc a moment later, and Vox leaves out the Return. Esc also stops a Retry that is running in the pill.</p>
+<p><strong>Your History is safer.</strong> If Vox could not read your History file when it opened, it could start over with an empty list. Now it leaves the file alone and tries again until your History is back.</p>
+<p><strong>Settings show what Vox really uses.</strong> If the microphone you chose is unplugged, you now see "Not connected", and Vox uses your Mac's default until it returns. A start sound that is missing no longer leaves an empty menu.</p>
+<p><strong>Shortcuts turn the microphone off.</strong> When you stop a "Listen and Transcribe" shortcut, Vox stops listening at once.</p>
+<p><strong>Clearer answers in the pill.</strong> A Retry that hears nothing now says "No speech heard". And if you cancel a download and start it again, you see its progress.</p>
+<h3>Vox 1.31.0b34 (2026-12-20)</h3>
+<p><strong>Long dictations get punctuation to the end.</strong> With Fast clean up, a dictation longer than about 200 words lost its punctuation halfway. Now all of it is punctuated. Numbers and web addresses stay as they are too: "3.5 dollars" no longer turns into "3.5 Dollars".</p>
+<p><strong>Play again works after you stop.</strong> If you stopped a read and pressed play on the finished pill, nothing came out. Now it plays. You can also drag back on a finished read, and it carries on from there.</p>
+<p><strong>The pill tells you when something goes wrong.</strong> A read that failed before its first word could sit on "Playing" forever. Now you see what happened, with a Retry button. Retry on a failed dictation ends properly too, and messages no longer stay around when you start to dictate.</p>
+<p><strong>Your dictionary behaves better.</strong> Lists from Excel or Windows now import in full, and Undo no longer makes a second copy of a word. A word like ".NET" or "C++" no longer changes "a net" or "vitamin c". To get "C++" when you say "see plus plus", add that phrase under "When Vox hears".</p>
+<p><strong>VoiceOver knows which pill is which.</strong> It now says "Read Aloud" while Vox reads to you.</p>
+<h3>Vox 1.31.0b33 (2026-12-19)</h3>
+<p><strong>Vox keeps running on the newest Macs.</strong> On a Mac with an M5 chip or later, a memory error that the chip detects no longer closes Vox. Your Mac saves a crash report instead, which helps us find and fix the cause.</p>
+<p>On earlier Macs, nothing changes.</p>
+<h3>Vox 1.31.0b32 (2026-12-19)</h3>
+<p><strong>Numbers look the way you write them.</strong> If your region uses a decimal comma, speeds and the silence delay now show it: 1,3× instead of 1.3×. This works in Settings and in the pill.</p>
+<p><strong>Percents follow your region too.</strong> Download and transcription progress now reads 42 % where that is the normal form.</p>
+<h3>Vox 1.31.0b31 (2026-12-19)</h3>
+<p><strong>Settings speaks clearly with VoiceOver.</strong> Each shortcut now says which action it belongs to, and Vox tells you when a shortcut is set, cleared or refused. Buttons in History and Storage name the item they act on, and the Dictionary tells you why an entry was not saved.</p>
+<p><strong>Warnings are easier to read.</strong> Warning and error text in Settings now has strong contrast in light mode, and so does the Beta label.</p>
+<p><strong>German keyboards look right.</strong> A shortcut with the ß key now shows ß.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b35/Vox-1.31.0b35.zip"
+                sparkle:edSignature="FjtKwhDq70sW7HIaTBhXKd8jDsi1stNf1bMibe2mZaA8mycXF6Ds5iwminJw7tX2R3fTCmp2OapwW+GbkbzNCQ=="
+                length="13583646"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b35/Vox-1.31.0b34-to-1.31.0b35.delta"
+                    sparkle:version="1.31.0b35"
+                    sparkle:deltaFrom="1.31.0b34"
+                    sparkle:edSignature="pwg/lcKIOc7z/UVTPito3sqdj5SkZYjS0lC+R/ASji8HT+/YJJMl9jYdgpzKG9vpa9aySg8VFwDvsYhCIFMCBw=="
+                    length="1227714"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b35/Vox-1.31.0b33-to-1.31.0b35.delta"
+                    sparkle:version="1.31.0b35"
+                    sparkle:deltaFrom="1.31.0b33"
+                    sparkle:edSignature="lzQ4z1RwidqCT9ibpB9/9paDs3kNbCUmBWEomj9LdcTomZ4+EckKCNjaoPE/mviiAcXzcag86b8svYAfbnrOAg=="
+                    length="1338294"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b35/Vox-1.30.0-to-1.31.0b35.delta"
+                    sparkle:version="1.31.0b35"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="9n7c42zqPiqikpUNyj2bLo4r4sM0s093QKvWA3Yr5wJEZcMkGjR3GvzpFa3wZoT/YaQQ5CJ3p6EDv7+Ft3a7Dg=="
+                    length="2151830"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b34</title>
             <pubDate>Sun, 20 Dec 2026 17:49:58 +0000</pubDate>
             <sparkle:version>1.31.0b34</sparkle:version>
