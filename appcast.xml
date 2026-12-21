@@ -5,6 +5,59 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b49</title>
+            <pubDate>Mon, 21 Dec 2026 15:07:56 +0000</pubDate>
+            <sparkle:version>1.31.0b49</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b49</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b49 (2026-12-21)</h3>
+<p><strong>Transcribe a cancelled recording from the menu bar</strong></p>
+<ul><li>If you cancel a dictation, its audio stays in History. The menu bar's History list now offers <strong>Transcribe and Insert at Cursor</strong> and <strong>Transcribe and Copy</strong> for that recording. Click the row to transcribe it and insert the text where your cursor is.</li><li>In Settings › History, Retry after a failed Transcribe Again now tries again instead of doing nothing.</li></ul>
+<h3>Vox 1.31.0b48 (2026-12-21)</h3>
+<p><strong>Smoother Dictionary and a calmer pill</strong></p>
+<ul><li>Settings › Dictionary opens and responds much faster with many entries. With 500 entries, a keystroke used to take about 75 ms and now takes about 3 ms.</li><li>The pill no longer redraws while it is not moving, for example on a paused read. This saves power.</li></ul>
+<h3>Vox 1.31.0b47 (2026-12-21)</h3>
+<p><strong>Auto-send is faster</strong></p>
+<ul><li>With auto-send on, Vox now presses Return as soon as your text is in the field, instead of always waiting about a third of a second. In apps that don't report where the cursor is, such as some chat apps and terminals, it waits as before.</li></ul>
+<h3>Vox 1.31.0b46 (2026-12-21)</h3>
+<p><strong>Long dictations finish faster</strong></p>
+<ul><li>When you dictate for longer than about 45 seconds, Vox now transcribes in the background while you talk. Your text appears about 0.2 seconds after you stop, no matter how long you spoke. An 8-minute dictation used to take more than 2 seconds.</li></ul>
+<h3>Vox 1.31.0b45 (2026-12-21)</h3>
+<p><strong>Faster microphone start</strong></p>
+<ul><li>Dictation starts recording sooner. The built-in microphone delivers its first audio about 130 ms sooner, and audio interfaces such as the Scarlett start about 140 ms sooner.</li><li>With Live mic on, Vox uses less power while it waits.</li></ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b49/Vox-1.31.0b49.zip"
+                sparkle:edSignature="NMFRAyIjka+PSEEeDsR5I58MmyGZ+G8PxqMTZlvV9hBnMMbJYHzdojm67qPGrk1tvPQ8bUF9mvWl5zsDc6/1Dw=="
+                length="13678055"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b49/Vox-1.31.0b48-to-1.31.0b49.delta"
+                    sparkle:version="1.31.0b49"
+                    sparkle:deltaFrom="1.31.0b48"
+                    sparkle:edSignature="dX5bYUOJjsMk8apSay8Yc4fCbbhgcI5dDsZLKH0LesTxvJxdwz7kxwIW5/GVAZ2igOapOvh7SwcIJfZ3ECnYDQ=="
+                    length="1167382"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b49/Vox-1.31.0b47-to-1.31.0b49.delta"
+                    sparkle:version="1.31.0b49"
+                    sparkle:deltaFrom="1.31.0b47"
+                    sparkle:edSignature="mhTNIuvKczu35cWpA0BKsnzEsDR5WLJB0ah2Owz1h6fDrnjzLCkEJB0PAutCLXzdRcTHEYP1bQX/j1HmW94uBQ=="
+                    length="1251754"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b49/Vox-1.30.0-to-1.31.0b49.delta"
+                    sparkle:version="1.31.0b49"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="v+TXIZYOr290JMaA+d2Y4V8imHDIcYdOno7c4jpY6s3BtDZt1rmFT56LFPg7w+pQl/bpF85usx3Yk5BvyGk6BQ=="
+                    length="2302678"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b48</title>
             <pubDate>Mon, 21 Dec 2026 13:38:47 +0000</pubDate>
             <sparkle:version>1.31.0b48</sparkle:version>
