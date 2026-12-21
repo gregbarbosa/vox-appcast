@@ -5,6 +5,59 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b51</title>
+            <pubDate>Mon, 21 Dec 2026 23:13:26 +0000</pubDate>
+            <sparkle:version>1.31.0b51</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b51</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b51 (2026-12-21)</h3>
+<p><strong>A lighter pill</strong></p>
+<ul><li><strong>The pill uses less power while you dictate.</strong> It redraws only when its level bars change, and its shape and text move as smoothly as before.</li><li><strong>Long dictations and long reads stay light.</strong> The pill no longer does more work as the text grows.</li><li><strong>Shortcuts respond sooner after Vox opens.</strong> A shortcut that you press right after launch no longer waits for a check of your sound output.</li></ul>
+<h3>Vox 1.31.0b50 (2026-12-21)</h3>
+<p><strong>History opens at once, at any size</strong></p>
+<ul><li><strong>Settings › History no longer freezes Vox.</strong> With a large History, the page could show a spinning pointer for 20 seconds or more. It now opens in a moment, whether you have ten items or thousands.</li><li><strong>The History settings are at the top.</strong> "Keep the last" and Location are now above the list, so you can change them without scrolling past every item.</li></ul>
+<h3>Vox 1.31.0b49 (2026-12-21)</h3>
+<p><strong>Transcribe a cancelled recording from the menu bar</strong></p>
+<ul><li>If you cancel a dictation, its audio stays in History. The menu bar's History list now offers <strong>Transcribe and Insert at Cursor</strong> and <strong>Transcribe and Copy</strong> for that recording. Click the row to transcribe it and insert the text where your cursor is.</li><li>In Settings › History, Retry after a failed Transcribe Again now tries again instead of doing nothing.</li></ul>
+<h3>Vox 1.31.0b48 (2026-12-21)</h3>
+<p><strong>Smoother Dictionary and a calmer pill</strong></p>
+<ul><li>Settings › Dictionary opens and responds much faster with many entries. With 500 entries, a keystroke used to take about 75 ms and now takes about 3 ms.</li><li>The pill no longer redraws while it is not moving, for example on a paused read. This saves power.</li></ul>
+<h3>Vox 1.31.0b47 (2026-12-21)</h3>
+<p><strong>Auto-send is faster</strong></p>
+<ul><li>With auto-send on, Vox now presses Return as soon as your text is in the field, instead of always waiting about a third of a second. In apps that don't report where the cursor is, such as some chat apps and terminals, it waits as before.</li></ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b51/Vox-1.31.0b51.zip"
+                sparkle:edSignature="igi+IbmjMErG64QwQ5NirP2ZTvscDXcY9qVZWfNLUfNPw+JjHLIeOl4/sgfCxrcOHYfzx1sKypFcc6t1swA0Dg=="
+                length="13678250"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b51/Vox-1.31.0b50-to-1.31.0b51.delta"
+                    sparkle:version="1.31.0b51"
+                    sparkle:deltaFrom="1.31.0b50"
+                    sparkle:edSignature="W7g3tZD5utYGPYA+CXQPcbswgXdgJlDth1pVAZWjQ4T27MRdaDe/WzLixPKHBNCBbSE4i7KlyVbyDZct7RGkCA=="
+                    length="1014918"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b51/Vox-1.31.0b49-to-1.31.0b51.delta"
+                    sparkle:version="1.31.0b51"
+                    sparkle:deltaFrom="1.31.0b49"
+                    sparkle:edSignature="93AG2mKDzwa/hEjh4h+9we8Bc9OxkAZMhYLK5u6fhsAsTbo0ofl2unLKphSSjyi/hbFNLQXH5CGFp1DMKRE2Bg=="
+                    length="1063138"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b51/Vox-1.30.0-to-1.31.0b51.delta"
+                    sparkle:version="1.31.0b51"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="j79uI5ZtmRTMRN3cl9eOt266gjIJVZbv0yoptXjIzbKNM14ZgF5tLqXyYmoDNbpHIpXTK32aUNuP13aEFUi6AA=="
+                    length="2346342"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b50</title>
             <pubDate>Mon, 21 Dec 2026 22:26:42 +0000</pubDate>
             <sparkle:version>1.31.0b50</sparkle:version>
