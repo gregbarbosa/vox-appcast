@@ -5,6 +5,57 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b47</title>
+            <pubDate>Mon, 21 Dec 2026 13:29:45 +0000</pubDate>
+            <sparkle:version>1.31.0b47</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b47</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b47 (2026-12-21)</h3>
+<p><strong>Auto-send is faster</strong></p>
+<ul><li>With auto-send on, Vox now presses Return as soon as your text is in the field, instead of always waiting about a third of a second. In apps that don't report where the cursor is, such as some chat apps and terminals, it waits as before.</li></ul>
+<h3>Vox 1.31.0b46 (2026-12-21)</h3>
+<p><strong>Long dictations finish faster</strong></p>
+<ul><li>When you dictate for longer than about 45 seconds, Vox now transcribes in the background while you talk. Your text appears about 0.2 seconds after you stop, no matter how long you spoke. An 8-minute dictation used to take more than 2 seconds.</li></ul>
+<h3>Vox 1.31.0b45 (2026-12-21)</h3>
+<p><strong>Faster microphone start</strong></p>
+<ul><li>Dictation starts recording sooner. The built-in microphone delivers its first audio about 130 ms sooner, and audio interfaces such as the Scarlett start about 140 ms sooner.</li><li>With Live mic on, Vox uses less power while it waits.</li></ul>
+<h3>Vox 1.31.0b44 (2026-12-20)</h3>
+<ul><li>Dictation: when you hold Option alone, the pill shows 100 ms sooner.</li></ul>
+<h3>Vox 1.31.0b43 (2026-12-20)</h3>
+<ul><li>Downloads: the Phonon voice download now shows its progress. Before, it stayed at 0% until it was done.</li></ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b47/Vox-1.31.0b47.zip"
+                sparkle:edSignature="JbEQPA3GXqZV/sKtXvt50TRBSquZry6ZTholJnWBUxW4OlPLlrW6egHmLu7YuNDlMOU+bh6xvOnOSmHcg5kMBQ=="
+                length="13656387"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b47/Vox-1.31.0b46-to-1.31.0b47.delta"
+                    sparkle:version="1.31.0b47"
+                    sparkle:deltaFrom="1.31.0b46"
+                    sparkle:edSignature="1yBs49m7sSR76T3Y4rU6IR2ZAWLgMzDVcm/IrxV0FwvX7faasJQeztfxRH26FzAxo9HV5ODzWIWeZKMAXW4eDA=="
+                    length="1123202"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b47/Vox-1.31.0b45-to-1.31.0b47.delta"
+                    sparkle:version="1.31.0b47"
+                    sparkle:deltaFrom="1.31.0b45"
+                    sparkle:edSignature="IXaosFb6tnDelyn4gYY+ez/YoGy+YIwU10otjXYR3UACZdDpA/yCua1DKSGoNgyTTxLGj9U8OEv6WErdLDBXCg=="
+                    length="1326054"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b47/Vox-1.30.0-to-1.31.0b47.delta"
+                    sparkle:version="1.31.0b47"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="lBvmvIxyYF0Qak91s3r7XNo6aQkJD9u75foWbefOw4feNhq3Q4V1YtwmFSdJbfgtDXmxazI/2IIjBqnL60fTAA=="
+                    length="2260858"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b46</title>
             <pubDate>Mon, 21 Dec 2026 06:30:25 +0000</pubDate>
             <sparkle:version>1.31.0b46</sparkle:version>
