@@ -5,6 +5,58 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b48</title>
+            <pubDate>Mon, 21 Dec 2026 13:38:47 +0000</pubDate>
+            <sparkle:version>1.31.0b48</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b48</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b48 (2026-12-21)</h3>
+<p><strong>Smoother Dictionary and a calmer pill</strong></p>
+<ul><li>Settings › Dictionary opens and responds much faster with many entries. With 500 entries, a keystroke used to take about 75 ms and now takes about 3 ms.</li><li>The pill no longer redraws while it is not moving, for example on a paused read. This saves power.</li></ul>
+<h3>Vox 1.31.0b47 (2026-12-21)</h3>
+<p><strong>Auto-send is faster</strong></p>
+<ul><li>With auto-send on, Vox now presses Return as soon as your text is in the field, instead of always waiting about a third of a second. In apps that don't report where the cursor is, such as some chat apps and terminals, it waits as before.</li></ul>
+<h3>Vox 1.31.0b46 (2026-12-21)</h3>
+<p><strong>Long dictations finish faster</strong></p>
+<ul><li>When you dictate for longer than about 45 seconds, Vox now transcribes in the background while you talk. Your text appears about 0.2 seconds after you stop, no matter how long you spoke. An 8-minute dictation used to take more than 2 seconds.</li></ul>
+<h3>Vox 1.31.0b45 (2026-12-21)</h3>
+<p><strong>Faster microphone start</strong></p>
+<ul><li>Dictation starts recording sooner. The built-in microphone delivers its first audio about 130 ms sooner, and audio interfaces such as the Scarlett start about 140 ms sooner.</li><li>With Live mic on, Vox uses less power while it waits.</li></ul>
+<h3>Vox 1.31.0b44 (2026-12-20)</h3>
+<ul><li>Dictation: when you hold Option alone, the pill shows 100 ms sooner.</li></ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b48/Vox-1.31.0b48.zip"
+                sparkle:edSignature="+48rBAnk8+vJ1i+Qafo1KayH7vfL1hzuemfhfqQ6qoa+oIURYlFGWSnab7vZ+LjHJThB9jvDA2oAPebMcXcDDg=="
+                length="13665701"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b48/Vox-1.31.0b47-to-1.31.0b48.delta"
+                    sparkle:version="1.31.0b48"
+                    sparkle:deltaFrom="1.31.0b47"
+                    sparkle:edSignature="sRI+3qoPAhUzuNsOBZ8wBbEtSbI/V0ZAYObOhNkvU+AceuByr/X/NwxXTfLg+s7tKomv+pGbEVp+fKK4L6afAA=="
+                    length="1106190"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b48/Vox-1.31.0b46-to-1.31.0b48.delta"
+                    sparkle:version="1.31.0b48"
+                    sparkle:deltaFrom="1.31.0b46"
+                    sparkle:edSignature="7J9zL4Dmut17HPYHBShckDNVC2e82nkBxDflioevM6bAJgaCNXMjj4fsjhDfEUM+LHojAPuqQTtturlJ7x82Cw=="
+                    length="1277742"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b48/Vox-1.30.0-to-1.31.0b48.delta"
+                    sparkle:version="1.31.0b48"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="jKPsq70oWq2pcuL4AyxrqFlrpR0+Ayv/yLznfP/IABbgQb+S6BwO2qkn4M+QTV61gY9BxTOO4avB+ANlzcVYCA=="
+                    length="2332022"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b47</title>
             <pubDate>Mon, 21 Dec 2026 13:29:45 +0000</pubDate>
             <sparkle:version>1.31.0b47</sparkle:version>
