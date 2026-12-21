@@ -5,6 +5,54 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b44</title>
+            <pubDate>Mon, 21 Dec 2026 04:20:53 +0000</pubDate>
+            <sparkle:version>1.31.0b44</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b44</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b44 (2026-12-20)</h3>
+<ul><li>Dictation: when you hold Option alone, the pill shows 100 ms sooner.</li></ul>
+<h3>Vox 1.31.0b43 (2026-12-20)</h3>
+<ul><li>Downloads: the Phonon voice download now shows its progress. Before, it stayed at 0% until it was done.</li></ul>
+<h3>Vox 1.31.0b42 (2026-12-20)</h3>
+<ul><li>Dictation: the hourly model check no longer unloads the model that you use. It loads a spare copy in the background, so a dictation during the check does not wait.</li></ul>
+<h3>Vox 1.31.0b41 (2026-12-20)</h3>
+<ul><li>Settings: typing in the Dictionary page is faster on a large dictionary. A letter that you type redraws only the add row, not every entry.</li><li>Settings: the Dictionary page works out each entry's "Sounds like" label once, not at each redraw.</li></ul>
+<h3>Vox 1.31.0b40 (2026-12-20)</h3>
+<ul><li>Dictation: muting and un-muting other audio no longer runs on the main thread, so the app stays smooth when you stop. The stop sound waits for the un-mute, so you hear it.</li><li>Dictation: the Fast clean-up step no longer pauses the app for up to 50 ms on long dictations.</li><li>Dictation: a lone-modifier hold does one model check instead of two.</li></ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b44/Vox-1.31.0b44.zip"
+                sparkle:edSignature="6VSd0pNTWFz38kPtcnBAG0kvlywGUk6mJtK5xl3vIsYUm62mLWbmDRekE+VV6cJbFKrQmrSryYHiYnAcfoFcDQ=="
+                length="13623500"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b44/Vox-1.31.0b43-to-1.31.0b44.delta"
+                    sparkle:version="1.31.0b44"
+                    sparkle:deltaFrom="1.31.0b43"
+                    sparkle:edSignature="NWgCaq6podd98Rh43nTEWKX/YMnknkV41PbeYeSTOW6XZv7R/X9v2yE8yOchOsvUzdKk9Y8uXzT62f/OTcisDQ=="
+                    length="1180242"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b44/Vox-1.31.0b42-to-1.31.0b44.delta"
+                    sparkle:version="1.31.0b44"
+                    sparkle:deltaFrom="1.31.0b42"
+                    sparkle:edSignature="AGnYgARkQrzIU0i4vPSf1O/q0INs4TRpIdNynWyXSUdRCjsWbkn9IzyKnA6+/Z3eH9WymyOKdi+DMww3iatPCw=="
+                    length="1235406"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b44/Vox-1.30.0-to-1.31.0b44.delta"
+                    sparkle:version="1.31.0b44"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="fgtwe0gFrR5gWDvz7GfoKFDa79qMZSRIsaHUSmENgURjJ5ayet20UBpNboPC0sLxHs3omGXN89jc2bT2ONBhBg=="
+                    length="2228594"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b43</title>
             <pubDate>Mon, 21 Dec 2026 00:58:52 +0000</pubDate>
             <sparkle:version>1.31.0b43</sparkle:version>
