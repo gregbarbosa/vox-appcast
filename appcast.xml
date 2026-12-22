@@ -5,6 +5,59 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b60</title>
+            <pubDate>Tue, 22 Dec 2026 23:13:17 +0000</pubDate>
+            <sparkle:version>1.31.0b60</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b60</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b60 (2026-12-22)</h3>
+<p><strong>Your text arrives a little sooner</strong></p>
+<ul><li><strong>Less waiting after you stop.</strong> Vox no longer waits for the microphone to shut down before it works on your words.</li><li><strong>Faster Dictionary corrections.</strong> Long dictations with a big Dictionary finish sooner, with the same results.</li></ul>
+<h3>Vox 1.31.0b59 (2026-12-22)</h3>
+<p><strong>Faster with a large History</strong></p>
+<ul><li><strong>Your text arrives sooner.</strong> If you keep hundreds or thousands of items in History, Vox now does much less work between your stop and the pasted text.</li><li><strong>History stays smooth during a model download.</strong> The page no longer redraws at each step of the download.</li></ul>
+<h3>Vox 1.31.0b58 (2026-12-22)</h3>
+<p><strong>Return comes sooner in Rex</strong></p>
+<ul><li><strong>Dictate and send, faster.</strong> With "Press Return after inserting" on, Vox now presses Return about 0.3 seconds sooner in Rex. Other apps work as before.</li></ul>
+<h3>Vox 1.31.0b57 (2026-12-22)</h3>
+<p><strong>Settings opens faster</strong></p>
+<ul><li><strong>General shows sooner.</strong> Vox no longer waits for macOS to answer two questions before it shows the page.</li><li><strong>Open Vox at login shows the right state.</strong> If macOS is slow to answer, the switch appears a moment later.</li></ul>
+<h3>Vox 1.31.0b56 (2026-12-22)</h3>
+<p><strong>Settings</strong></p>
+<ul><li><strong>Pages change faster.</strong> When you click from one Settings page to another, the new page now appears a little sooner.</li></ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b60/Vox-1.31.0b60.zip"
+                sparkle:edSignature="RPq0XPanOTa64nWAEgObUdoN22CjoKv8yhjxALLPHuXSPJqA6t7fizr67PjfVxaQVRx/R5CSBq3KS1M16ez4AA=="
+                length="13728954"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b60/Vox-1.31.0b59-to-1.31.0b60.delta"
+                    sparkle:version="1.31.0b60"
+                    sparkle:deltaFrom="1.31.0b59"
+                    sparkle:edSignature="GrdEPomKjt3o2RW9rwfePAGUS0bC4IFceFTQq0kmiiRZ3PUOEAWLHCRoxS3rAY/PDQ1BF86loFsqzcCVlkaGAw=="
+                    length="1149826"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b60/Vox-1.31.0b58-to-1.31.0b60.delta"
+                    sparkle:version="1.31.0b60"
+                    sparkle:deltaFrom="1.31.0b58"
+                    sparkle:edSignature="IYS/5Fj8eJBuxURpELMvIYCSGU2GqifHH71iMJGipcXuOMkCsDMUWPKGp/Le6ovieRqSNdjzgfyjK6bSJxtpCw=="
+                    length="1151574"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b60/Vox-1.30.0-to-1.31.0b60.delta"
+                    sparkle:version="1.31.0b60"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="Wy4gx4fmgjwuaCiQjPZSGdv8LCe6KLp011bBNa9CixNolYkmgtpl9hxr4Nuknne21G1aqVRLBtQ5DwycyuCGCg=="
+                    length="2413130"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b59</title>
             <pubDate>Tue, 22 Dec 2026 22:02:18 +0000</pubDate>
             <sparkle:version>1.31.0b59</sparkle:version>
