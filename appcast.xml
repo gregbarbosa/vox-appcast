@@ -5,6 +5,59 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b57</title>
+            <pubDate>Tue, 22 Dec 2026 19:44:47 +0000</pubDate>
+            <sparkle:version>1.31.0b57</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b57</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b57 (2026-12-22)</h3>
+<p><strong>Settings opens faster</strong></p>
+<ul><li><strong>General shows sooner.</strong> Vox no longer waits for macOS to answer two questions before it shows the page.</li><li><strong>Open Vox at login shows the right state.</strong> If macOS is slow to answer, the switch appears a moment later.</li></ul>
+<h3>Vox 1.31.0b56 (2026-12-22)</h3>
+<p><strong>Settings</strong></p>
+<ul><li><strong>Pages change faster.</strong> When you click from one Settings page to another, the new page now appears a little sooner.</li></ul>
+<h3>Vox 1.31.0b55 (2026-12-21)</h3>
+<p><strong>Vox tells you when the microphone is the problem</strong></p>
+<ul><li><strong>"Microphone sent no sound" is a new message.</strong> When your microphone is muted or sends nothing, Vox now says so instead of "No speech heard". Click <strong>Open Settings</strong> to choose another microphone.</li><li><strong>"Couldn't start recording" now has an Open Settings button,</strong> so the next step is one click away.</li></ul>
+<h3>Vox 1.31.0b54 (2026-12-21)</h3>
+<p><strong>A calmer, clearer pill</strong></p>
+<ul><li><strong>The pill leaves quietly.</strong> It now simply fades out where it is. After a read ends, it stays for one second instead of three.</li><li><strong>It follows you to your other screen.</strong> When you start a read or a dictation while the pill still shows on another screen, it moves to the screen you are working on.</li><li><strong>Buttons light up under the pointer,</strong> so you can see what a click will do.</li><li><strong>A click that slips no longer moves the pill.</strong> Only a real drag changes its place.</li><li><strong>Short messages take less space.</strong> The pill is now only as wide as its message.</li><li><strong>Better with accessibility settings.</strong> VoiceOver finds the pill where it is and tells you what you can do when something fails. Reduce Motion removes all blur and zoom. Increase Contrast gives the pill a clear edge.</li></ul>
+<h3>Vox 1.31.0b53 (2026-12-21)</h3>
+<p><strong>Faster search in the Dictionary</strong></p>
+<ul><li><strong>Typing in Search keeps up with you.</strong> In Settings › Dictionary, the list now follows your typing much faster, even with hundreds of entries.</li><li><strong>Your edit stays put.</strong> If you are editing an entry and then type in Search, the entry stays in the list with what you typed until you close it.</li></ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b57/Vox-1.31.0b57.zip"
+                sparkle:edSignature="gHTcXFHKYwPtDsCXSZgvUCMdhWDSBMRcNs4XCdFK9Cx46AyKh4yNunLzHQbyIW44FQO9nnKx1ASJ5qWnIJ7cAA=="
+                length="13717698"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b57/Vox-1.31.0b56-to-1.31.0b57.delta"
+                    sparkle:version="1.31.0b57"
+                    sparkle:deltaFrom="1.31.0b56"
+                    sparkle:edSignature="O2LzbJMvbqaK1eWXw0uFcGstTtVRgMXNqvYHDen3BHjkPoSOOJ6tbFemgIfHyv/EXDJAmCLMIXLK5BXdM81nDQ=="
+                    length="1119018"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b57/Vox-1.31.0b55-to-1.31.0b57.delta"
+                    sparkle:version="1.31.0b57"
+                    sparkle:deltaFrom="1.31.0b55"
+                    sparkle:edSignature="jBYLQYairzExqXbRISfR4JxGMYEkrq2HX244y2NNbcujjiq9s6inXFuPI6DYDogxFbSlgvggnwzkFptCqM7tAg=="
+                    length="1279014"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b57/Vox-1.30.0-to-1.31.0b57.delta"
+                    sparkle:version="1.31.0b57"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="v0bZcHVOSdHl5IudCe7v91Y9DNKZqheHjOvfizUxdiV/IHqUANUTl8ev2azKrdsqtqCUpKOKLQwVDD6eUwMRAA=="
+                    length="2404042"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b56</title>
             <pubDate>Tue, 22 Dec 2026 15:14:37 +0000</pubDate>
             <sparkle:version>1.31.0b56</sparkle:version>
