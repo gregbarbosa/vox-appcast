@@ -5,6 +5,59 @@
         <description>Updates for Vox — read selected text aloud and dictate, on-device.</description>
         <language>en</language>
         <item>
+            <title>1.31.0b61</title>
+            <pubDate>Wed, 23 Dec 2026 00:53:17 +0000</pubDate>
+            <sparkle:version>1.31.0b61</sparkle:version>
+            <sparkle:shortVersionString>1.31.0b61</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h3>Vox 1.31.0b61 (2026-12-22)</h3>
+<p><strong>Smoother read aloud for long texts</strong></p>
+<ul><li><strong>Play starts sooner.</strong> Long recordings in History, and texts that you already listened to, now start with less delay.</li><li><strong>No hitch at the end.</strong> Vox saves the audio of a long read in the background when it finishes.</li></ul>
+<h3>Vox 1.31.0b60 (2026-12-22)</h3>
+<p><strong>Your text arrives a little sooner</strong></p>
+<ul><li><strong>Less waiting after you stop.</strong> Vox no longer waits for the microphone to shut down before it works on your words.</li><li><strong>Faster Dictionary corrections.</strong> Long dictations with a big Dictionary finish sooner, with the same results.</li></ul>
+<h3>Vox 1.31.0b59 (2026-12-22)</h3>
+<p><strong>Faster with a large History</strong></p>
+<ul><li><strong>Your text arrives sooner.</strong> If you keep hundreds or thousands of items in History, Vox now does much less work between your stop and the pasted text.</li><li><strong>History stays smooth during a model download.</strong> The page no longer redraws at each step of the download.</li></ul>
+<h3>Vox 1.31.0b58 (2026-12-22)</h3>
+<p><strong>Return comes sooner in Rex</strong></p>
+<ul><li><strong>Dictate and send, faster.</strong> With "Press Return after inserting" on, Vox now presses Return about 0.3 seconds sooner in Rex. Other apps work as before.</li></ul>
+<h3>Vox 1.31.0b57 (2026-12-22)</h3>
+<p><strong>Settings opens faster</strong></p>
+<ul><li><strong>General shows sooner.</strong> Vox no longer waits for macOS to answer two questions before it shows the page.</li><li><strong>Open Vox at login shows the right state.</strong> If macOS is slow to answer, the switch appears a moment later.</li></ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b61/Vox-1.31.0b61.zip"
+                sparkle:edSignature="+fzNxdhz0OXmO7II+Bmi5gFwEE9IsbP9+k7OtUdxiLWgM8MHUOMRuTRemF2hgF4rO66zheRTcv71qSCmrl1pCA=="
+                length="13738586"
+                type="application/octet-stream" />
+            <sparkle:deltas>
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b61/Vox-1.31.0b60-to-1.31.0b61.delta"
+                    sparkle:version="1.31.0b61"
+                    sparkle:deltaFrom="1.31.0b60"
+                    sparkle:edSignature="+pgObNGPSDGIsxoq9FaTNHLyKInVa8B0ILc5xHWY0yOcpPS61IJPIoPLgeoc3cTlCtOZ7Q4WFgplSMbnQP3kDg=="
+                    length="1202226"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b61/Vox-1.31.0b59-to-1.31.0b61.delta"
+                    sparkle:version="1.31.0b61"
+                    sparkle:deltaFrom="1.31.0b59"
+                    sparkle:edSignature="vB/IH1Ht0xsOtbCDU1YBXrZD2pdsewU6WHzjULrsnD26rNsSnNdr1lVwTyosKORdIxHLnNWUewVShchqIsRKDA=="
+                    length="1285930"
+                    type="application/octet-stream" />
+                <enclosure
+                    url="https://github.com/gregbarbosa/vox-appcast/releases/download/v1.31.0b61/Vox-1.30.0-to-1.31.0b61.delta"
+                    sparkle:version="1.31.0b61"
+                    sparkle:deltaFrom="1.30.0"
+                    sparkle:edSignature="5PB8ybl6oGT+129aoQmpDRGm04URUYxQluj5slaSMJ9DpzJP8hk4q8vG6kcnwY5bCN6dz/3DNc2EwgW2PMrUCQ=="
+                    length="2441614"
+                    type="application/octet-stream" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.31.0b60</title>
             <pubDate>Tue, 22 Dec 2026 23:13:17 +0000</pubDate>
             <sparkle:version>1.31.0b60</sparkle:version>
